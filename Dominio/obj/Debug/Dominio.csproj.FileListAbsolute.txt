@@ -1,0 +1,6 @@
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\Dominio\bin\Debug\Dominio.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\Dominio\bin\Debug\Dominio.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\Dominio\obj\Debug\Dominio.csproj.AssemblyReference.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\Dominio\obj\Debug\Dominio.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\Dominio\obj\Debug\Dominio.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\Dominio\obj\Debug\Dominio.pdb

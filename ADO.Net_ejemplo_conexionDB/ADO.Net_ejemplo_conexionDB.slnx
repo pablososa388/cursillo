@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../Dominio/Dominio.csproj" Id="a62b47cd-569a-4c50-ac18-11300153b318" />
+  <Project Path="../negocio/negocio.csproj" Id="7aa429e7-3c63-4441-a93d-ccc63008c8c4" />
+  <Project Path="ADO.Net_ejemplo_conexionDB.csproj" Id="d26cfd1c-af02-4063-ab7d-0b124393db33" />
+</Solution>

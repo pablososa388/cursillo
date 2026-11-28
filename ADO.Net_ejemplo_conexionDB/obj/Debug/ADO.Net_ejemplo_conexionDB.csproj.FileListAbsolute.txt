@@ -1,0 +1,17 @@
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\ADO.Net_ejemplo_conexionDB.exe.config
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\ADO.Net_ejemplo_conexionDB.exe
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\ADO.Net_ejemplo_conexionDB.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.csproj.AssemblyReference.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.Form1.resources
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.Properties.Resources.resources
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.csproj.GenerateResource.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.csproj.CoreCompileInputs.cache
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.exe
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\Dominio.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\Dominio.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_.6E597987.Up2Date
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\negocio.dll
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\bin\Debug\negocio.pdb
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.ventana2.resources
+C:\Users\pablo\OneDrive\Escritorio\Curso C# lvl2\U6.6_ejemplo_conexionDB\ADO.Net_ejemplo_conexionDB\obj\Debug\ADO.Net_ejemplo_conexionDB.FrmAltaPokemon.resources
